@@ -1,0 +1,81 @@
+{
+  "scenario": "python-idioms-drills",
+  "name": "Python Idioms: Decorators, Generators & Files",
+  "templateRepo": "coding-eval-test/scenario-python-idioms-drills",
+  "projectPath": "problems",
+  "docsAllowList": [
+    "CsvExporter",
+    "Exporter",
+    "Item",
+    "Point",
+    "Positive",
+    "Proxy",
+    "Registered",
+    "RowError",
+    "Transaction",
+    "append_log",
+    "auto_repr",
+    "batched",
+    "begin",
+    "chain_sources",
+    "commit",
+    "counted",
+    "error_messages",
+    "first",
+    "ignoring",
+    "job",
+    "only",
+    "parse",
+    "price",
+    "read",
+    "read_sales",
+    "retry",
+    "rollback",
+    "running_total",
+    "second",
+    "temporary_item",
+    "write_summary"
+  ],
+  "categories": [
+    {
+      "category": "P1",
+      "points": 20,
+      "label": "P1 — Decorators",
+      "path": "problems/p1_decorators",
+      "tests": 10,
+      "guards": 4
+    },
+    {
+      "category": "P2",
+      "points": 20,
+      "label": "P2 — Generators",
+      "path": "problems/p2_generators",
+      "tests": 10,
+      "guards": 3
+    },
+    {
+      "category": "P3",
+      "points": 20,
+      "label": "P3 — Context managers",
+      "path": "problems/p3_context_managers",
+      "tests": 9,
+      "guards": 4
+    },
+    {
+      "category": "P4",
+      "points": 20,
+      "label": "P4 — File I/O",
+      "path": "problems/p4_file_io",
+      "tests": 10,
+      "guards": 3
+    },
+    {
+      "category": "P5",
+      "points": 20,
+      "label": "P5 — Metaprogramming",
+      "path": "problems/p5_metaprogramming",
+      "tests": 10,
+      "guards": 3
+    }
+  ]
+}
